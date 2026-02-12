@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GitHub Finder (Vue.js)
 
 A GitHub user finder application built with **Vue.js** using the **GitHub API**.  
@@ -58,3 +59,7 @@ This project is licensed under the **MIT License**.
 ---
 
 ⭐ If you like this project, consider giving it a star on GitHub!
+=======
+# GitHub-Finder
+Vue.js ile geliştirilmiş GitHub kullanıcı arama uygulaması
+>>>>>>> e29fe87eae3a7aeda641ab91933825e328bd35fc
